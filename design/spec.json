@@ -1,0 +1,150 @@
+{
+  "_comment": "كل باراميتر تصميم في الملف ده. البوت بيقرأه ومش بيغيّر حاجة غير بأمر صريح.",
+  "non_negotiables": {
+    "caption_timing": "بداية ونهاية كل كابشن لازم يطابقوا الكلمة المسموعة في الصوت، بحد أقصى إطار واحد (1/30 ثانية). أي انحراف = رندر فاشل، مش رندر مقبول.",
+    "verify_against_audio": "الرندر مش بيخلص غير لما حد يسمع الفيديو كله من أوله لآخره ويتأكد من كل كابشن مقابل الكلمة المسموعة. مفيش حاجة بتتسلّم قبل المراجعة.",
+    "drift_is_failure": "أي كابشن بيوصل قبل كلمته أو بعدها = الرندر فاشل. مفيش «قريب كفاية» ومفيش استثناء.",
+    "review_before_delivery": "المراجعة بتحصل قبل التسليم، مش بعد شكوى. مفيش نشر ولا إرسال لأي حاجة ما اتسمعتش كاملة."
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "band": {
+    "width": 1080,
+    "height": 664,
+    "y": 132,
+    "source_y_ratio": 0.29,
+    "scale_filter": "lanczos",
+    "unsharp": "5:5:0.6",
+    "feather_px": 70,
+    "feather_pow": 0.9,
+    "shade_top_px": 150,
+    "shade_top_pow": 1.5,
+    "shade_top_alpha": 205,
+    "shade_bot_px": 170,
+    "shade_bot_pow": 1.4,
+    "shade_bot_alpha": 225,
+    "shade_rgb": [
+      5,
+      6,
+      9
+    ]
+  },
+  "background": {
+    "top_rgb": [
+      7,
+      8,
+      12
+    ],
+    "mid_rgb": [
+      14,
+      16,
+      24
+    ],
+    "bottom_rgb": [
+      4,
+      5,
+      8
+    ],
+    "mid_stop": 0.42,
+    "glow_rgb": [
+      20,
+      18,
+      24
+    ],
+    "glow_xy": [
+      540,
+      431
+    ],
+    "vignette": 0.5,
+    "sweep_count": 2,
+    "sweep_rgb": [
+      200,
+      208,
+      240
+    ],
+    "sweep_alpha": 34,
+    "sweep_angle": -13,
+    "particles": 86,
+    "particle_rgb": [
+      240,
+      232,
+      210
+    ]
+  },
+  "name": {
+    "text": "أمجد سمير",
+    "font": "NotoKufiArabic-Medium.ttf",
+    "size": 36,
+    "rgb": [
+      150,
+      145,
+      128
+    ],
+    "alpha": 0.9,
+    "ink_top_y": 46
+  },
+  "progress_bar": {
+    "height": 5,
+    "track_rgb": [
+      20,
+      20,
+      26
+    ],
+    "fill_rgb": [
+      150,
+      120,
+      62
+    ]
+  },
+  "caption": {
+    "font": "Lifta-Black.otf",
+    "block_ink_top_y": 884,
+    "max_words_per_line": 5,
+    "size": 98,
+    "size_min": 44,
+    "max_width": 990,
+    "gap_ratio": 0.26,
+    "line_step_ratio": 1.18,
+    "rgb": [
+      248,
+      243,
+      233
+    ],
+    "gold_rgb": [
+      222,
+      184,
+      100
+    ],
+    "gold_hold_s": 0.4,
+    "word_fade_s": 0.12,
+    "word_rise_px": 14,
+    "word_rise_s": 0.2,
+    "shadow_blur_ratio": 0.09,
+    "shadow_offset_ratio": 0.035
+  },
+  "audio": {
+    "bed_file": "nasheed_bed.mp3",
+    "bed_under_voice_db": 7.3,
+    "duck": {
+      "threshold": 0.35,
+      "ratio": 1.8,
+      "attack": 20,
+      "release": 400,
+      "makeup": 1
+    },
+    "fade_in_s": 1.6,
+    "fade_out_s": 2.7,
+    "quran_fade_s": 0.3,
+    "limiter": 0.97
+  },
+  "output": {
+    "master_video_bitrate": "8M",
+    "master_maxrate": "10M",
+    "master_bufsize": "16M",
+    "master_audio_bitrate": "160k",
+    "pix_fmt": "yuv420p"
+  }
+}
